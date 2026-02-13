@@ -33,11 +33,23 @@ const Header: React.FC = () => {
     { name: 'Contact', path: '/contact', icon: <PhoneCall className="w-5 h-5 mr-1" /> },
   ];
 
+  const isHomeHero = location.pathname === '/' && !scrolled;
+
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-white shadow-md py-2' : 'bg-transparent py-4'
-      }`}
+        scrolled ? 'bg-white shadow-md py-2' : 'py-4'
+      } ${!scrolled && !isHomeHero ? 'bg-transparent' : ''}`}
+      style={
+        isHomeHero
+          ? {
+              background: 'linear-gradient(180deg, rgba(15,31,53,0.94) 0%, rgba(15,31,53,0.78) 45%, rgba(15,31,53,0.45) 80%, transparent 100%)',
+              backdropFilter: 'saturate(1.15) blur(10px)',
+              WebkitBackdropFilter: 'saturate(1.15) blur(10px)',
+              boxShadow: '0 1px 0 rgba(255,255,255,0.06) inset',
+            }
+          : undefined
+      }
     >
       <div className="container mx-auto px-4 flex justify-between items-center">
         <Link to="/" className="flex items-center">

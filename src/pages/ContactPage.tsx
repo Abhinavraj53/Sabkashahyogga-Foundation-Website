@@ -85,7 +85,7 @@ const ContactPage: React.FC = () => {
               <h2 className="text-3xl font-bold text-primary mb-6">Our Location</h2>
               <div className="bg-gray-200 rounded-lg overflow-hidden h-96 shadow-md">
                 <iframe
-                  src="https://maps.google.com/maps?q=Shikarpur,+Uttar+Pradesh,+India&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  src="https://maps.google.com/maps?q=28.272316,78.0271378&z=17&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
